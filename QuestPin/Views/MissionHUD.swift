@@ -28,22 +28,14 @@ struct MissionHUD: View {
                         .lineLimit(2)
                         .opacity(0.85)
                 }
-                HStack(spacing: 10) {
-                    if let distance {
-                        Label(distanceText(distance), systemImage: "location.fill")
-                    } else {
-                        Label("Finding you…", systemImage: "location.slash")
-                    }
-                    if let travelTime {
-                        Label(etaText(travelTime), systemImage: "clock")
-                    }
-                    Text(style.id.rewardText(mission.reward))
-                        .foregroundStyle(style.accent)
+                // Drop the reward, then the travel time, rather than squash the distance.
+                ViewThatFits(in: .horizontal) {
+                    statsRow(showTravel: true, showReward: true)
+                    statsRow(showTravel: true, showReward: false)
+                    statsRow(showTravel: false, showReward: false)
                 }
                 .font(style.font(12, .bold))
                 .labelStyle(.titleAndIcon)
-                .lineLimit(1)
-                .minimumScaleFactor(0.7)
             }
             Spacer(minLength: 0)
 
@@ -86,6 +78,25 @@ struct MissionHUD: View {
         .frame(width: 48, height: 48)
         .opacity(bearing == nil ? 0.4 : 1)
         .accessibilityHidden(true)
+    }
+
+    private func statsRow(showTravel: Bool, showReward: Bool) -> some View {
+        HStack(spacing: 10) {
+            if let distance {
+                Label(distanceText(distance), systemImage: "location.fill")
+            } else {
+                Label("Finding you…", systemImage: "location.slash")
+            }
+            if showTravel, let travelTime {
+                Label(etaText(travelTime), systemImage: "clock")
+            }
+            if showReward {
+                Text(style.id.rewardText(mission.reward))
+                    .foregroundStyle(style.accent)
+            }
+        }
+        .lineLimit(1)
+        .fixedSize()
     }
 
     private func etaText(_ seconds: TimeInterval) -> String {
