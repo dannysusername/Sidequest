@@ -3,9 +3,10 @@ name: Screenshots
 on:
   push:
     branches: [main]
+    # Only when something on screen may have changed, to save Mac build minutes.
     paths:
-      - "QuestPin/**"
-      - "QuestPin.xcodeproj/**"
+      - "QuestPin/Views/**"
+      - "QuestPin/Theme/**"
       - "scripts/screenshots.sh"
       - ".github/workflows/screenshots.yml"
   workflow_dispatch:
