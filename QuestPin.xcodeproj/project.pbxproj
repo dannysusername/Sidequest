@@ -7,6 +7,7 @@
 	objects = {
 
 /* Begin PBXBuildFile section */
+		E72AE73CD9C7CE883C454663 /* DemoMode.swift in Sources */ = {isa = PBXBuildFile; fileRef = 78FFAB577682C99B1D005BF3 /* DemoMode.swift */; };
 		9AF1E44A08A6527B7781EC38 /* QuestPinApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 01913D4C1425BA795257C952 /* QuestPinApp.swift */; };
 		BE7E772FEBEFD04E1A7CAE2D /* GeoMath.swift in Sources */ = {isa = PBXBuildFile; fileRef = 336B2CFD1C537A6809E86C90 /* GeoMath.swift */; };
 		65859048A6D2DA6080E271C7 /* Mission.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0C47203C540EE59D158B6C40 /* Mission.swift */; };
@@ -60,6 +61,7 @@
 		431806DF8F30AD3A64A5075D /* Components.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Components.swift; sourceTree = "<group>"; };
 		4D66F70D1932F292941154A1 /* MissionCodec.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MissionCodec.swift; sourceTree = "<group>"; };
 		4DD3A0883DF2A0A80B0F6300 /* MissionCodecTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MissionCodecTests.swift; sourceTree = "<group>"; };
+		78FFAB577682C99B1D005BF3 /* DemoMode.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DemoMode.swift; sourceTree = "<group>"; };
 		7C0FAECE651B9449733911F2 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
 		979BC1A88D6124E31C7638D3 /* MissionEngineTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MissionEngineTests.swift; sourceTree = "<group>"; };
 		9D3A154C3477B68AE52D1F1D /* MissionEngine.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MissionEngine.swift; sourceTree = "<group>"; };
@@ -196,6 +198,7 @@
 		FE7054E7AFC0F55A8CB45989 /* App */ = {
 			isa = PBXGroup;
 			children = (
+				78FFAB577682C99B1D005BF3 /* DemoMode.swift */,
 				01913D4C1425BA795257C952 /* QuestPinApp.swift */,
 			);
 			path = App;
@@ -309,6 +312,7 @@
 			isa = PBXSourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				E72AE73CD9C7CE883C454663 /* DemoMode.swift in Sources */,
 				9AF1E44A08A6527B7781EC38 /* QuestPinApp.swift in Sources */,
 				BE7E772FEBEFD04E1A7CAE2D /* GeoMath.swift in Sources */,
 				65859048A6D2DA6080E271C7 /* Mission.swift in Sources */,

@@ -109,7 +109,10 @@ struct MapScreen: View {
             guard let new else { return nil }
             return new.success ? .success : .error
         }
-        .onAppear { location.start() }
+        .onAppear {
+            location.start()
+            if DemoMode.isOn { startDemo() }
+        }
         .onReceive(ticker) { date in
             now = date
             tick()
@@ -290,6 +293,18 @@ struct MapScreen: View {
     }
 
     // MARK: Actions
+
+    private func startDemo() {
+        if store.missions.isEmpty { store.seedDemo(around: DemoMode.center) }
+        camera = .region(MKCoordinateRegion(center: DemoMode.center.coordinate,
+                                            latitudinalMeters: 2_600, longitudinalMeters: 2_600))
+        if let raw = DemoMode.sheet, let kind = SheetKind(rawValue: raw) {
+            sheet = kind
+        }
+        if let result = DemoMode.result {
+            store.showDemoResult(success: result != "failed")
+        }
+    }
 
     private func tick() {
         let check = store.tick(player: location.point, horizontalAccuracy: location.location?.horizontalAccuracy, now: now)
