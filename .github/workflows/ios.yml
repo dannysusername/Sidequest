@@ -1,0 +1,58 @@
+name: Build and test
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - "QuestPin/**"
+      - "QuestPinTests/**"
+      - "QuestPin.xcodeproj/**"
+      - ".github/workflows/**"
+  pull_request:
+  workflow_dispatch:
+
+jobs:
+  test:
+    runs-on: macos-15
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Xcode version
+        shell: bash
+        run: xcodebuild -version
+
+      - name: Pick an iPhone simulator
+        id: sim
+        shell: bash
+        run: |
+          UDID=$(xcrun simctl list devices available -j | python3 -c "
+          import json, sys
+          devices = json.load(sys.stdin)['devices']
+          runtimes = sorted((k for k in devices if 'iOS' in k), reverse=True)
+          for runtime in runtimes:
+              for d in devices[runtime]:
+                  if d['name'].startswith('iPhone'):
+                      print(d['udid']); sys.exit(0)
+          sys.exit(1)
+          ")
+          echo "udid=$UDID" >> "$GITHUB_OUTPUT"
+
+      - name: Unit tests (simulator)
+        shell: bash
+        run: |
+          xcodebuild test \
+            -project QuestPin.xcodeproj \
+            -scheme QuestPin \
+            -destination "id=${{ steps.sim.outputs.udid }}" \
+            CODE_SIGNING_ALLOWED=NO
+
+      - name: Build for a real iPhone (unsigned)
+        shell: bash
+        run: |
+          xcodebuild build \
+            -project QuestPin.xcodeproj \
+            -scheme QuestPin \
+            -sdk iphoneos \
+            -destination "generic/platform=iOS" \
+            CODE_SIGNING_ALLOWED=NO

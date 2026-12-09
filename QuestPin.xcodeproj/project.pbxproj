@@ -1,0 +1,554 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 56;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		9AF1E44A08A6527B7781EC38 /* QuestPinApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 01913D4C1425BA795257C952 /* QuestPinApp.swift */; };
+		BE7E772FEBEFD04E1A7CAE2D /* GeoMath.swift in Sources */ = {isa = PBXBuildFile; fileRef = 336B2CFD1C537A6809E86C90 /* GeoMath.swift */; };
+		65859048A6D2DA6080E271C7 /* Mission.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0C47203C540EE59D158B6C40 /* Mission.swift */; };
+		E613FDDCDBDFCBB3F0E4BEEC /* MissionCodec.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4D66F70D1932F292941154A1 /* MissionCodec.swift */; };
+		0E56A376E4DBCA4038594F9E /* MissionEngine.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9D3A154C3477B68AE52D1F1D /* MissionEngine.swift */; };
+		9DC41278097ECA6F6B56D21B /* MissionTemplates.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0DC09EE3AC8239428E206A72 /* MissionTemplates.swift */; };
+		DAD3412CD96611ABFAB7C625 /* ThemeID.swift in Sources */ = {isa = PBXBuildFile; fileRef = EBF269151589555B13D0BA09 /* ThemeID.swift */; };
+		A2638B56D05797D9E40D377B /* LocationManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = 37899D33D844C59B95B212AF /* LocationManager.swift */; };
+		08B302E0D93DBDD769070AE2 /* MapServices.swift in Sources */ = {isa = PBXBuildFile; fileRef = A79167CB76314A641B81D6FB /* MapServices.swift */; };
+		304C3715E184158A8504F069 /* MissionStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = 314792F7ECCB099A1B89F179 /* MissionStore.swift */; };
+		47C246E2EBBF01E961E7C093 /* ThemeEffects.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9EF32BAA6B6DB2AF0ED5DB97 /* ThemeEffects.swift */; };
+		ED9CF694A36A36FAB5C801FC /* ThemeStyle.swift in Sources */ = {isa = PBXBuildFile; fileRef = 082DB9FF19E38FA0061A5C9B /* ThemeStyle.swift */; };
+		443E82A0845C3AD257A64509 /* Components.swift in Sources */ = {isa = PBXBuildFile; fileRef = 431806DF8F30AD3A64A5075D /* Components.swift */; };
+		C2D407B0226612C09D8930E3 /* CreateMissionView.swift in Sources */ = {isa = PBXBuildFile; fileRef = EC28E202748F1CE40F5E1DA7 /* CreateMissionView.swift */; };
+		AEA8F093CAB981C21B4D8226 /* ImportMissionView.swift in Sources */ = {isa = PBXBuildFile; fileRef = A88FD2972EA0B4FD4A5866C3 /* ImportMissionView.swift */; };
+		51CF32C48E1FA6B9267DE882 /* MapScreen.swift in Sources */ = {isa = PBXBuildFile; fileRef = FF21EC3A66747D315A097E31 /* MapScreen.swift */; };
+		664AFEEF2E658A8E012D113D /* MissionCard.swift in Sources */ = {isa = PBXBuildFile; fileRef = B4AFDC9E08AFA1722CE21698 /* MissionCard.swift */; };
+		BDCC5E1EB7159A2D541341D4 /* MissionHUD.swift in Sources */ = {isa = PBXBuildFile; fileRef = 09174A109287D91661AACF87 /* MissionHUD.swift */; };
+		320D2460FE87469D7652013C /* MissionListView.swift in Sources */ = {isa = PBXBuildFile; fileRef = EE6E309084AE335A5DB4B56B /* MissionListView.swift */; };
+		2A799BE911ED5D7D05C8E336 /* ThemePickerView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3B60CA9DD3C8E4BE05D8B8D7 /* ThemePickerView.swift */; };
+		68E77C0A5E2EAF12DFE71B5B /* GeoMathTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = EB09FA4A1514A649F5E5692F /* GeoMathTests.swift */; };
+		86FC395EC38DDC8125A7BF33 /* MissionCodecTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4DD3A0883DF2A0A80B0F6300 /* MissionCodecTests.swift */; };
+		6796156CDBEE6B5F70094A6B /* MissionEngineTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 979BC1A88D6124E31C7638D3 /* MissionEngineTests.swift */; };
+		99ACEB2938FD0175333D286E /* MissionStoreTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = D40C6E7D2E806CFB10334CF4 /* MissionStoreTests.swift */; };
+		F19D0EC9F055761085B8D455 /* ThemeTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = BA136207D913A6C556DFD4B2 /* ThemeTests.swift */; };
+		84267045848A26049AFA1241 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 7C0FAECE651B9449733911F2 /* Assets.xcassets */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		431387EB7262E1CFC79B125E /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 46F86FAA6BBF9AC94A7E4595 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 6439CF22188FA14BBD363342;
+			remoteInfo = QuestPin;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXFileReference section */
+		7BCCADA3021C07D12E775CB5 /* QuestPin.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = QuestPin.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		195F9293022CEE80C9E8D0C0 /* QuestPinTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = QuestPinTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		01913D4C1425BA795257C952 /* QuestPinApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = QuestPinApp.swift; sourceTree = "<group>"; };
+		082DB9FF19E38FA0061A5C9B /* ThemeStyle.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ThemeStyle.swift; sourceTree = "<group>"; };
+		09174A109287D91661AACF87 /* MissionHUD.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MissionHUD.swift; sourceTree = "<group>"; };
+		0C47203C540EE59D158B6C40 /* Mission.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Mission.swift; sourceTree = "<group>"; };
+		0DC09EE3AC8239428E206A72 /* MissionTemplates.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MissionTemplates.swift; sourceTree = "<group>"; };
+		314792F7ECCB099A1B89F179 /* MissionStore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MissionStore.swift; sourceTree = "<group>"; };
+		336B2CFD1C537A6809E86C90 /* GeoMath.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GeoMath.swift; sourceTree = "<group>"; };
+		37899D33D844C59B95B212AF /* LocationManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LocationManager.swift; sourceTree = "<group>"; };
+		3B60CA9DD3C8E4BE05D8B8D7 /* ThemePickerView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ThemePickerView.swift; sourceTree = "<group>"; };
+		431806DF8F30AD3A64A5075D /* Components.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Components.swift; sourceTree = "<group>"; };
+		4D66F70D1932F292941154A1 /* MissionCodec.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MissionCodec.swift; sourceTree = "<group>"; };
+		4DD3A0883DF2A0A80B0F6300 /* MissionCodecTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MissionCodecTests.swift; sourceTree = "<group>"; };
+		7C0FAECE651B9449733911F2 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		979BC1A88D6124E31C7638D3 /* MissionEngineTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MissionEngineTests.swift; sourceTree = "<group>"; };
+		9D3A154C3477B68AE52D1F1D /* MissionEngine.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MissionEngine.swift; sourceTree = "<group>"; };
+		9EF32BAA6B6DB2AF0ED5DB97 /* ThemeEffects.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ThemeEffects.swift; sourceTree = "<group>"; };
+		A79167CB76314A641B81D6FB /* MapServices.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MapServices.swift; sourceTree = "<group>"; };
+		A88FD2972EA0B4FD4A5866C3 /* ImportMissionView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ImportMissionView.swift; sourceTree = "<group>"; };
+		B4AFDC9E08AFA1722CE21698 /* MissionCard.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MissionCard.swift; sourceTree = "<group>"; };
+		BA136207D913A6C556DFD4B2 /* ThemeTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ThemeTests.swift; sourceTree = "<group>"; };
+		D40C6E7D2E806CFB10334CF4 /* MissionStoreTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MissionStoreTests.swift; sourceTree = "<group>"; };
+		E42BFEB60E4BD2A435A5C909 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+		EB09FA4A1514A649F5E5692F /* GeoMathTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GeoMathTests.swift; sourceTree = "<group>"; };
+		EBF269151589555B13D0BA09 /* ThemeID.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ThemeID.swift; sourceTree = "<group>"; };
+		EC28E202748F1CE40F5E1DA7 /* CreateMissionView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CreateMissionView.swift; sourceTree = "<group>"; };
+		EE6E309084AE335A5DB4B56B /* MissionListView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MissionListView.swift; sourceTree = "<group>"; };
+		FF21EC3A66747D315A097E31 /* MapScreen.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MapScreen.swift; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		56BAF137DAAFD967197255D3 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		72EAF812E2D653AC0BDA8C73 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		5928955287B8089ED2177128 = {
+			isa = PBXGroup;
+			children = (
+				08162C6AA7094AEC292B9486 /* QuestPin */,
+				06145F30B78B16F3C0C31126 /* QuestPinTests */,
+				BF7A2D27A78D590BDEF15AF2 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		BF7A2D27A78D590BDEF15AF2 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				7BCCADA3021C07D12E775CB5 /* QuestPin.app */,
+				195F9293022CEE80C9E8D0C0 /* QuestPinTests.xctest */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		06145F30B78B16F3C0C31126 /* QuestPinTests */ = {
+			isa = PBXGroup;
+			children = (
+				EB09FA4A1514A649F5E5692F /* GeoMathTests.swift */,
+				4DD3A0883DF2A0A80B0F6300 /* MissionCodecTests.swift */,
+				979BC1A88D6124E31C7638D3 /* MissionEngineTests.swift */,
+				D40C6E7D2E806CFB10334CF4 /* MissionStoreTests.swift */,
+				BA136207D913A6C556DFD4B2 /* ThemeTests.swift */,
+			);
+			path = QuestPinTests;
+			sourceTree = "<group>";
+		};
+		08162C6AA7094AEC292B9486 /* QuestPin */ = {
+			isa = PBXGroup;
+			children = (
+				FE7054E7AFC0F55A8CB45989 /* App */,
+				A07ABA3AC95FF626BC5E88B7 /* Models */,
+				A78404C311749B347928CEF1 /* Resources */,
+				FFBEAE051F6FC418576CC311 /* Services */,
+				8DB5D11CB9A4805E33B94B3F /* Store */,
+				8635E9819E1AA7BF3217DF78 /* Theme */,
+				9985BC5338F9DAC39DDD2C98 /* Views */,
+			);
+			path = QuestPin;
+			sourceTree = "<group>";
+		};
+		8635E9819E1AA7BF3217DF78 /* Theme */ = {
+			isa = PBXGroup;
+			children = (
+				9EF32BAA6B6DB2AF0ED5DB97 /* ThemeEffects.swift */,
+				082DB9FF19E38FA0061A5C9B /* ThemeStyle.swift */,
+			);
+			path = Theme;
+			sourceTree = "<group>";
+		};
+		8DB5D11CB9A4805E33B94B3F /* Store */ = {
+			isa = PBXGroup;
+			children = (
+				314792F7ECCB099A1B89F179 /* MissionStore.swift */,
+			);
+			path = Store;
+			sourceTree = "<group>";
+		};
+		9985BC5338F9DAC39DDD2C98 /* Views */ = {
+			isa = PBXGroup;
+			children = (
+				431806DF8F30AD3A64A5075D /* Components.swift */,
+				EC28E202748F1CE40F5E1DA7 /* CreateMissionView.swift */,
+				A88FD2972EA0B4FD4A5866C3 /* ImportMissionView.swift */,
+				FF21EC3A66747D315A097E31 /* MapScreen.swift */,
+				B4AFDC9E08AFA1722CE21698 /* MissionCard.swift */,
+				09174A109287D91661AACF87 /* MissionHUD.swift */,
+				EE6E309084AE335A5DB4B56B /* MissionListView.swift */,
+				3B60CA9DD3C8E4BE05D8B8D7 /* ThemePickerView.swift */,
+			);
+			path = Views;
+			sourceTree = "<group>";
+		};
+		A07ABA3AC95FF626BC5E88B7 /* Models */ = {
+			isa = PBXGroup;
+			children = (
+				336B2CFD1C537A6809E86C90 /* GeoMath.swift */,
+				0C47203C540EE59D158B6C40 /* Mission.swift */,
+				4D66F70D1932F292941154A1 /* MissionCodec.swift */,
+				9D3A154C3477B68AE52D1F1D /* MissionEngine.swift */,
+				0DC09EE3AC8239428E206A72 /* MissionTemplates.swift */,
+				EBF269151589555B13D0BA09 /* ThemeID.swift */,
+			);
+			path = Models;
+			sourceTree = "<group>";
+		};
+		A78404C311749B347928CEF1 /* Resources */ = {
+			isa = PBXGroup;
+			children = (
+				7C0FAECE651B9449733911F2 /* Assets.xcassets */,
+				E42BFEB60E4BD2A435A5C909 /* Info.plist */,
+			);
+			path = Resources;
+			sourceTree = "<group>";
+		};
+		FE7054E7AFC0F55A8CB45989 /* App */ = {
+			isa = PBXGroup;
+			children = (
+				01913D4C1425BA795257C952 /* QuestPinApp.swift */,
+			);
+			path = App;
+			sourceTree = "<group>";
+		};
+		FFBEAE051F6FC418576CC311 /* Services */ = {
+			isa = PBXGroup;
+			children = (
+				37899D33D844C59B95B212AF /* LocationManager.swift */,
+				A79167CB76314A641B81D6FB /* MapServices.swift */,
+			);
+			path = Services;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		6439CF22188FA14BBD363342 /* QuestPin */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = B6A0C7F3DBDB13FA51D1E93D /* Build configuration list for PBXNativeTarget "QuestPin" */;
+			buildPhases = (
+				869AA75568406BC6181D282D /* Sources */,
+				56BAF137DAAFD967197255D3 /* Frameworks */,
+				77417434AB4C68AD87C05857 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = QuestPin;
+			productName = QuestPin;
+			productReference = 7BCCADA3021C07D12E775CB5 /* QuestPin.app */;
+			productType = "com.apple.product-type.application";
+		};
+		BA128F9D3C0D15FFB32AEEA8 /* QuestPinTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = EDFDF356BB003BBD7A8EBE8F /* Build configuration list for PBXNativeTarget "QuestPinTests" */;
+			buildPhases = (
+				6E010B3D85AA514D3FB28B7F /* Sources */,
+				72EAF812E2D653AC0BDA8C73 /* Frameworks */,
+				C279A62352D5669E78F3532A /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				E54DEBD65D8142E7785275AA /* PBXTargetDependency */,
+			);
+			name = QuestPinTests;
+			productName = QuestPinTests;
+			productReference = 195F9293022CEE80C9E8D0C0 /* QuestPinTests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		46F86FAA6BBF9AC94A7E4595 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 1500;
+				LastUpgradeCheck = 1500;
+				TargetAttributes = {
+					6439CF22188FA14BBD363342 = {
+						CreatedOnToolsVersion = 15.0;
+					};
+					BA128F9D3C0D15FFB32AEEA8 = {
+						CreatedOnToolsVersion = 15.0;
+						TestTargetID = 6439CF22188FA14BBD363342;
+					};
+				};
+			};
+			buildConfigurationList = 941699BFB2EF13E9FAC4105D /* Build configuration list for PBXProject "QuestPin" */;
+			compatibilityVersion = "Xcode 14.0";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = 5928955287B8089ED2177128;
+			productRefGroup = BF7A2D27A78D590BDEF15AF2 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				6439CF22188FA14BBD363342 /* QuestPin */,
+				BA128F9D3C0D15FFB32AEEA8 /* QuestPinTests */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		77417434AB4C68AD87C05857 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				84267045848A26049AFA1241 /* Assets.xcassets in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		C279A62352D5669E78F3532A /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		869AA75568406BC6181D282D /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				9AF1E44A08A6527B7781EC38 /* QuestPinApp.swift in Sources */,
+				BE7E772FEBEFD04E1A7CAE2D /* GeoMath.swift in Sources */,
+				65859048A6D2DA6080E271C7 /* Mission.swift in Sources */,
+				E613FDDCDBDFCBB3F0E4BEEC /* MissionCodec.swift in Sources */,
+				0E56A376E4DBCA4038594F9E /* MissionEngine.swift in Sources */,
+				9DC41278097ECA6F6B56D21B /* MissionTemplates.swift in Sources */,
+				DAD3412CD96611ABFAB7C625 /* ThemeID.swift in Sources */,
+				A2638B56D05797D9E40D377B /* LocationManager.swift in Sources */,
+				08B302E0D93DBDD769070AE2 /* MapServices.swift in Sources */,
+				304C3715E184158A8504F069 /* MissionStore.swift in Sources */,
+				47C246E2EBBF01E961E7C093 /* ThemeEffects.swift in Sources */,
+				ED9CF694A36A36FAB5C801FC /* ThemeStyle.swift in Sources */,
+				443E82A0845C3AD257A64509 /* Components.swift in Sources */,
+				C2D407B0226612C09D8930E3 /* CreateMissionView.swift in Sources */,
+				AEA8F093CAB981C21B4D8226 /* ImportMissionView.swift in Sources */,
+				51CF32C48E1FA6B9267DE882 /* MapScreen.swift in Sources */,
+				664AFEEF2E658A8E012D113D /* MissionCard.swift in Sources */,
+				BDCC5E1EB7159A2D541341D4 /* MissionHUD.swift in Sources */,
+				320D2460FE87469D7652013C /* MissionListView.swift in Sources */,
+				2A799BE911ED5D7D05C8E336 /* ThemePickerView.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		6E010B3D85AA514D3FB28B7F /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				68E77C0A5E2EAF12DFE71B5B /* GeoMathTests.swift in Sources */,
+				86FC395EC38DDC8125A7BF33 /* MissionCodecTests.swift in Sources */,
+				6796156CDBEE6B5F70094A6B /* MissionEngineTests.swift in Sources */,
+				99ACEB2938FD0175333D286E /* MissionStoreTests.swift in Sources */,
+				F19D0EC9F055761085B8D455 /* ThemeTests.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		E54DEBD65D8142E7785275AA /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 6439CF22188FA14BBD363342 /* QuestPin */;
+			targetProxy = 431387EB7262E1CFC79B125E /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		EC86DC4F4B4C60C3EC031655 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "DEBUG $(inherited)";
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+			};
+			name = Debug;
+		};
+		7BF40F069D95C38DE60AA602 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		0F9FC8EE2C99E07A9753399D /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = "";
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = QuestPin/Resources/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.dannysusername.questpin;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SUPPORTS_MACCATALYST = NO;
+				SUPPORTS_MAC_DESIGNED_FOR_IPHONE_IPAD = NO;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Debug;
+		};
+		1483FA26082F598A11F242FF /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = "";
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = QuestPin/Resources/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.dannysusername.questpin;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SUPPORTS_MACCATALYST = NO;
+				SUPPORTS_MAC_DESIGNED_FOR_IPHONE_IPAD = NO;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Release;
+		};
+		7CB61F3D2D3B2A7FBA3915B0 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = "";
+				GENERATE_INFOPLIST_FILE = YES;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.dannysusername.questpin.tests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 1;
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/QuestPin.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/QuestPin";
+			};
+			name = Debug;
+		};
+		C3B1D3E1EA0DF0CA96EE4015 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = "";
+				GENERATE_INFOPLIST_FILE = YES;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.dannysusername.questpin.tests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 1;
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/QuestPin.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/QuestPin";
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		941699BFB2EF13E9FAC4105D /* Build configuration list for PBXProject "QuestPin" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				EC86DC4F4B4C60C3EC031655 /* Debug */,
+				7BF40F069D95C38DE60AA602 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		B6A0C7F3DBDB13FA51D1E93D /* Build configuration list for PBXNativeTarget "QuestPin" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				0F9FC8EE2C99E07A9753399D /* Debug */,
+				1483FA26082F598A11F242FF /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		EDFDF356BB003BBD7A8EBE8F /* Build configuration list for PBXNativeTarget "QuestPinTests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				7CB61F3D2D3B2A7FBA3915B0 /* Debug */,
+				C3B1D3E1EA0DF0CA96EE4015 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = 46F86FAA6BBF9AC94A7E4595 /* Project object */;
+}
