@@ -101,7 +101,7 @@ struct ImportMissionView: View {
                 }
             }
         }
-        .tint(style.accent)
+        .tint(style.controlTint)
     }
 
     private func open() {
@@ -171,6 +171,6 @@ struct ProfileView: View {
                 Button("Reset stats", role: .destructive) { store.resetStats() }
             }
         }
-        .tint(style.accent)
+        .tint(style.controlTint)
     }
 }

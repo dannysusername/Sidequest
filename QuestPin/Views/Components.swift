@@ -159,8 +159,12 @@ struct HUDButton: View {
                     )
                 Text(style.text(label))
                     .font(style.font(10, .heavy))
-                    .foregroundStyle(.white)
-                    .shadow(color: .black.opacity(0.8), radius: 2)
+                    .lineLimit(1)
+                    .fixedSize()
+                    .foregroundStyle(style.panelText)
+                    .padding(.horizontal, 6)
+                    .padding(.vertical, 2)
+                    .background(style.panel, in: RoundedRectangle(cornerRadius: style.corner == 0 ? 0 : 8, style: .continuous))
             }
         }
         .buttonStyle(.plain)

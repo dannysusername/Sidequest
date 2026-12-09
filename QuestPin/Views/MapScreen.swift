@@ -300,6 +300,17 @@ struct MapScreen: View {
                                             latitudinalMeters: 2_600, longitudinalMeters: 2_600))
         if let raw = DemoMode.sheet, let kind = SheetKind(rawValue: raw) {
             sheet = kind
+        } else if DemoMode.sheet == "incoming" {
+            incoming = Mission(
+                title: "Taco Run",
+                objective: "Bring back three al pastor tacos.",
+                target: GeoMath.offset(DemoMode.center, bearingDegrees: 60, meters: 500),
+                placeName: "Taqueria",
+                reward: 900,
+                timeLimitMinutes: 25,
+                difficulty: .hard,
+                sender: "Marco"
+            )
         }
         if let result = DemoMode.result {
             store.showDemoResult(success: result != "failed")

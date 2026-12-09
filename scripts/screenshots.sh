@@ -38,6 +38,8 @@ shot sheet-create   -themeID sunsetSyndicate -QPSheet create
 shot sheet-list     -themeID extractionOps  -QPSheet list
 shot sheet-profile  -themeID blockWorld     -QPSheet profile
 shot sheet-paste    -themeID stormCircle    -QPSheet importLink
+shot sheet-incoming -themeID orbitalHUD     -QPSheet incoming
+shot sheet-create-light -themeID stormCircle -QPSheet create
 shot result-passed  -themeID sunsetSyndicate -QPResult passed
 shot result-failed  -themeID dustRunner     -QPResult failed
 

@@ -182,3 +182,11 @@ extension Color {
         )
     }
 }
+
+extension ThemeStyle {
+    /// Color for buttons and switches on the plain system screens (forms and lists).
+    /// A bright yellow reads poorly on a white form, so light styles with one use their second color.
+    var controlTint: Color {
+        colorScheme == .light && id == .stormCircle ? secondary : accent
+    }
+}

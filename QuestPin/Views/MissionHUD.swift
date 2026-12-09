@@ -42,6 +42,8 @@ struct MissionHUD: View {
                 }
                 .font(style.font(12, .bold))
                 .labelStyle(.titleAndIcon)
+                .lineLimit(1)
+                .minimumScaleFactor(0.7)
             }
             Spacer(minLength: 0)
 

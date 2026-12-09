@@ -43,7 +43,7 @@ struct MissionListView: View {
                                     Button { store.replay(id: mission.id) } label: {
                                         Label("Replay", systemImage: "arrow.counterclockwise")
                                     }
-                                    .tint(style.accent)
+                                    .tint(style.controlTint)
                                 }
                         }
                     } header: {
@@ -66,7 +66,7 @@ struct MissionListView: View {
                 Button("Remove finished", role: .destructive) { store.clearFinished() }
             }
         }
-        .tint(style.accent)
+        .tint(style.controlTint)
     }
 
     private var statsRow: some View {

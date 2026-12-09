@@ -111,7 +111,7 @@ struct CreateMissionView: View {
                 }
             }
         }
-        .tint(style.accent)
+        .tint(style.controlTint)
     }
 
     private var rewardStep: Int {
@@ -134,7 +134,7 @@ struct CreateMissionView: View {
             Map(position: $camera) {
                 if let target {
                     Marker(placeName ?? "Mission", systemImage: "flag.fill", coordinate: target.coordinate)
-                        .tint(style.accent)
+                        .tint(style.controlTint)
                     MapCircle(center: target.coordinate, radius: radius)
                         .foregroundStyle(style.accent.opacity(0.2))
                         .stroke(style.accent, lineWidth: 1.5)
