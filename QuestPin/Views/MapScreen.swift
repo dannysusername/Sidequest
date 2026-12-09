@@ -373,7 +373,12 @@ struct MapScreen: View {
     }
 
     private func accept(_ mission: Mission, startNow: Bool) {
-        store.add(mission)
+        // Opening the same link twice shouldn't make two copies of the mission.
+        let existing = store.openMissions.first {
+            $0.title == mission.title && GeoMath.distance($0.target, mission.target) < 5
+        }
+        let mission = existing ?? mission
+        if existing == nil { store.add(mission) }
         if startNow {
             start(mission)
         } else {
@@ -383,10 +388,19 @@ struct MapScreen: View {
     }
 
     private func openMissionLink(_ url: URL) {
+        let mission: Mission
         do {
-            incoming = try MissionCodec.decode(url)
+            mission = try MissionCodec.decode(url)
         } catch {
             flash("That mission link is broken or incomplete.")
+            return
+        }
+        if sheet != nil {
+            // Only one sheet can show at a time: close the open one, then show the mission.
+            queuedIncoming = mission
+            sheet = nil
+        } else {
+            incoming = mission
         }
     }
 

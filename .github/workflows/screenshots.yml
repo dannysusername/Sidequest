@@ -39,6 +39,8 @@ jobs:
 
       - name: Take screenshots
         shell: bash
+        env:
+          PRINT_SHOTS: "1"
         run: scripts/screenshots.sh "${{ steps.sim.outputs.udid }}" screenshots
 
       - uses: actions/upload-artifact@v4

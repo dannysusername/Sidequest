@@ -58,3 +58,19 @@ echo "shot incoming-link"
 # The app's console, in case something went wrong at launch.
 xcrun simctl spawn "$UDID" log show --last 5m --style compact \
   --predicate 'process == "QuestPin"' > "$OUT/app-log.txt" 2>&1 || true
+
+# Small JPEG copies printed into the job log, for reviewers who can't download artifacts.
+if [ "${PRINT_SHOTS:-0}" = "1" ]; then
+  mkdir -p "$OUT/small"
+  for f in "$OUT"/*.png; do
+    name=$(basename "$f" .png)
+    sips -s format jpeg -s formatOptions 70 --resampleWidth 560 "$f" --out "$OUT/small/$name.jpg" >/dev/null
+    echo "=====SHOT $name"
+    base64 -i "$OUT/small/$name.jpg" | tr -d '\n'
+    echo
+    echo "=====END $name"
+  done
+  echo "=====LOG"
+  tail -n 200 "$OUT/app-log.txt" || true
+  echo "=====ENDLOG"
+fi
